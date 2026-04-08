@@ -51,7 +51,6 @@ brew untap elgap/tap
 ## Documentation
 
 - [AI Curator GitHub](https://github.com/elgap/ai-curator)
-- [AI Curator Documentation](https://edukaai.elgap.ai)
 
 ## License
 
